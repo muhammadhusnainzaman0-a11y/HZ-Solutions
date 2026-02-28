@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Husnain Zaman | Accounting, Audit & Tax Services</title>
+  <meta name="description" content="Accounting, audit support, tax filing, SECP & compliance. Simple, professional and responsive service." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Subtle background canvas (gentle touch) -->
+  <canvas id="mesh" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a class="brand" href="#top" aria-label="Home">
+        <div class="logo">HZ</div>
+        <div class="brand-text">
+          <h1>Husnain Zaman</h1>
+          <p class="subtitle">CA Finalist • Accounting | Audit | Tax | Compliance</p>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#tools">Tools</a>
+        <a href="#about">About</a>
+        <a class="pill" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h2>Professional Accounting, Audit & Tax Services</h2>
+          <p>Focused, reliable support for bookkeeping, tax filing, IFRS financial statements, and corporate compliance.</p>
+          <div class="cta">
+            <a class="btn primary" href="#contact">Request Consultation</a>
+            <a class="btn ghost" id="whatsappBtn" href="#">WhatsApp</a>
+          </div>
+        </div>
+        <div class="mini-graphs" aria-hidden="true">
+          <div class="spark up"></div>
+          <div class="spark down"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="center">Services</h2>
+        <div class="grid-3">
+          <div class="card"><h3>Tax Filing</h3><p>Salary, Business & AOP returns with timely e‑filing.</p></div>
+          <div class="card"><h3>NTN & GST Registration</h3><p>Registration, portal setup and first‑time compliance.</p></div>
+          <div class="card"><h3>Monthly Bookkeeping</h3><p>Clean ledgers, reconciliations and monthly reports.</p></div>
+          <div class="card"><h3>Financial Statements</h3><p>IFRS‑compliant standalone / consolidated FS.</p></div>
+          <div class="card"><h3>SECP & Incorporation</h3><p>Company incorporation and ongoing filings.</p></div>
+          <div class="card"><h3>Audit Support</h3><p>Lead schedules, working papers and query handling.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="section alt">
+      <div class="container">
+        <h2 class="center">Tools</h2>
+        <div class="grid-3">
+          <div class="tool card">
+            <h4>Salary Tax Calculator (PK)</h4>
+            <div class="calc">
+              <label>Annual Salary (PKR)</label>
+              <input id="salary" type="number" min="0" placeholder="e.g., 2400000" />
+              <button class="btn small" id="calcTax">Calculate</button>
+              <div id="taxResult" class="result muted"></div>
+            </div>
+          </div>
+          <div class="tool card">
+            <h4>NPV Calculator</h4>
+            <div class="calc">
+              <label>Discount Rate (%)</label>
+              <input id="rate" type="number" min="0" step="0.1" placeholder="12" />
+              <label>Cash Flows (comma‑separated)</label>
+              <input id="flows" type="text" placeholder="-500000, 150000, 200000, 250000, 300000" />
+              <button class="btn small" id="calcNPV">Calculate</button>
+              <div id="npvResult" class="result muted"></div>
+            </div>
+          </div>
+          <div class="tool card">
+            <h4>Loan EMI</h4>
+            <div class="calc">
+              <label>Principal (PKR)</label>
+              <input id="emiP" type="number" min="0" placeholder="500000" />
+              <label>Annual Rate (%)</label>
+              <input id="emiR" type="number" min="0" step="0.01" placeholder="18" />
+              <label>Tenor (months)</label>
+              <input id="emiN" type="number" min="1" placeholder="36" />
+              <button class="btn small" id="calcEMI">Calculate</button>
+              <div id="emiResult" class="result muted"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container two-col">
+        <div class="about-photo">
+          <img src="profile.jpg" alt="Profile photo" />
+        </div>
+        <div>
+          <h2>About Husnain</h2>
+          <p>CA Finalist with hands‑on experience in external audits, IFRS financial reporting, taxation and corporate compliance. Experienced with manufacturing, real estate, pharma, services and public sector clients.</p>
+          <ul class="ticks compact">
+            <li>Accurate & timely work</li>
+            <li>Affordable fees</li>
+            <li>Professional CA‑level expertise</li>
+            <li>Fast response & fully online service</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2 class="center">Get in Touch</h2>
+        <div class="grid-2 contact-grid">
+          <div class="form-embed card">
+            <h3>Consultation Form</h3>
+            <iframe title="Google Form" src="https://docs.google.com/forms/d/e/1FAIpQLSeqratHOoYVutUJVW03pKovnwWJvQ3rT1kmmijEfcgVX4JD0g/viewform?embedded=true" width="100%" height="720" frameborder="0"></iframe>
+          </div>
+          <div class="contact-card card">
+            <h3>Direct Contact</h3>
+            <ul class="contact-list">
+              <li>Email: <a id="emailLink" href="mailto:muhammadhusnainzaman0@gmail.com">muhammadhusnainzaman0@gmail.com</a></li>
+              <li>WhatsApp: <a id="waLink" href="#">+92 309 2637271</a></li>
+              <li>LinkedIn: <a href="https://www.linkedin.com/in/husnain-zaman-3a08253a1" target="_blank" rel="noopener">/in/husnain-zaman-3a08253a1</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Husnain Zaman — All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
